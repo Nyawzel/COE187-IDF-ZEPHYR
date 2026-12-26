@@ -1,0 +1,15 @@
+/ {
+    ultrasonic: ultrasonic {
+        trig-gpios = <&gpio0 25 GPIO_ACTIVE_HIGH>;
+        echo-gpios = <&gpio0 26 GPIO_ACTIVE_HIGH>;
+    };
+
+    leds {
+        compatible = "gpio-leds";
+
+        proximity_led: proximity_led {
+            gpios = <&gpio0 27 GPIO_ACTIVE_HIGH>;
+            label = "Proximity LED";
+        };
+    };
+};
